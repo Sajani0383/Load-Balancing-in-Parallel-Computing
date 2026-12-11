@@ -76,6 +76,17 @@ load_balancing_simulation.py
 
 ---
 
+## ▶️ **How to Run**
+
+```bash
+pip install -r requirements.txt
+python load_balancing_simulation.py
+```
+
+The single-algorithm scripts can be run the same way, e.g. `python load_balancing_first_fit.py`.
+
+---
+
 ## 📤 **Sample Output**
 
 Output of `python load_balancing_simulation.py` (tasks = [20, 10, 5, 15, 25, 5, 30], 3 processors, capacity 40), followed by a grouped bar chart with a dashed line at the capacity:
